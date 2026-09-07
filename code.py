@@ -9,3 +9,4 @@ print("This line never runs")
 #types of errors
 # 1st one is compile time error
 # 2nd one is runtime errorgi
+print("clsnw")
