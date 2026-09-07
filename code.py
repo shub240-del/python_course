@@ -10,3 +10,4 @@ print("This line never runs")
 # 1st one is compile time error
 # 2nd one is runtime errorgi
 print("clsnw")
+print("time")
