@@ -1,8 +1,8 @@
-name = (input("what is your name"))
+# name = (input("what is your name"))
 
-age =  (input("how old are you"))
-print("hello" , name)
-print( "you are" , age , "years old")
+# age =  (input("how old are you"))
+# print("hello" , name)
+# print( "you are" , age , "years old")
 
 sum = 82+12
 subtraction = 44-44
