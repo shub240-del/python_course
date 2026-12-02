@@ -19,3 +19,11 @@ if n>=18:
         print("Can vote")
 else:
         print("Cannot vote")
+x=int(input())
+y=int(input())
+if x>=y:
+        print(x)
+elif x<=y:
+        print(y)
+else:
+        print(x or y)
