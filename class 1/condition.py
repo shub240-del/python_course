@@ -14,3 +14,8 @@ if n%2==0:
         print("Even")
 if n%2!=0:
         print("Odd")
+n=int(input())
+if n>=18:
+        print("Can vote")
+else:
+        print("Cannot vote")
